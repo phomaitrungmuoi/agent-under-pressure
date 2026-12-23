@@ -1,0 +1,12 @@
+{
+  "name": "agent-under-pressure",
+  "version": "1.0.0",
+  "description": "Revise work the user rejected: reproduce the complaint, fix its cause, keep what already worked, and respect any attempt limit the user set.",
+  "keywords": [
+    "revision",
+    "feedback",
+    "debugging",
+    "design",
+    "writing"
+  ]
+}

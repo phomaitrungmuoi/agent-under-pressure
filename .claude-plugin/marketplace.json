@@ -1,0 +1,13 @@
+{
+  "name": "agent-under-pressure",
+  "owner": {
+    "name": "phomaitrungmuoi"
+  },
+  "plugins": [
+    {
+      "name": "agent-under-pressure",
+      "source": "./",
+      "description": "Revise work the user rejected: reproduce the complaint, fix its cause, keep what already worked."
+    }
+  ]
+}

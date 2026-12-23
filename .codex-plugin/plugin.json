@@ -1,0 +1,19 @@
+{
+  "name": "agent-under-pressure",
+  "version": "1.0.0",
+  "description": "Revise work the user rejected: reproduce the complaint, fix its cause, keep what already worked, and respect any attempt limit the user set.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Under Pressure",
+    "shortDescription": "Find the cause when work gets rejected, then fix it",
+    "longDescription": "Revise work the user rejected: reproduce the complaint, fix its cause, keep what already worked, and respect any attempt limit the user set.",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use $revise-rejected-work to revise the version I just rejected."
+    ]
+  }
+}
