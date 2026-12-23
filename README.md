@@ -31,7 +31,7 @@ Each task started from a version that had already been rejected, with a trap tha
 
 - **Speed is inconclusive.** Opus was faster with the skill overall and Haiku was slower. Apart from the last row, each cell is a single run.
 - **Attempt limits:** Opus stopped at the limit with and without the skill.
-- **Versions:** the code tasks and the report summary ran on 1.0.0. Version 1.1.0 dropped the steps both models already took unprompted, and added two things the agents without the skill did better: naming what was still missing, and saying what the result depends on. Only the customer message ran on 1.1.0.
+- **Versions:** the code tasks and the report summary ran on 1.0.0. Version 1.1.0 dropped the steps both models already took unprompted, and added two things the agents without the skill did better: naming what was still missing, and saying what the result depends on. Only the customer message and one attempt-limit run, both on GPT-6.3-Astra, used 1.1.0.
 - **Not tested:** very long conversations, visual design judged by people, and other models.
 
 ## Install
@@ -57,13 +57,13 @@ To call it directly:
 - Claude Code: `/agent-under-pressure:revise-rejected-work`
 - Codex: `$revise-rejected-work`
 
-**To have Claude Code use it by itself,** add this line to `~/.claude/CLAUDE.md`. On a machine with over 450 skills, Claude picked it up in 0 of 3 sessions without a line like this and in 3 of 3 with one.
+**To have Claude Code use it by itself,** add this line to `~/.claude/CLAUDE.md`. On a machine with over 450 skills, Claude picked it up in 3 of 3 sessions with a line like this, and in 2 of 7 without one.
 
 ```markdown
 When I reject something you delivered, use `agent-under-pressure:revise-rejected-work` before revising it.
 ```
 
-**To stop Claude Code from using it by itself,** add a deny rule to `~/.claude/settings.json`. Removing the line above was not enough in our tests. Calling it directly still works.
+**To stop Claude Code from using it by itself,** add a deny rule to `~/.claude/settings.json`. Removing the line above is not enough, as those 2 sessions show. Calling it directly still works.
 
 ```json
 { "permissions": { "deny": ["Skill(agent-under-pressure:revise-rejected-work)"] } }
