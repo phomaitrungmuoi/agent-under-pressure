@@ -7,7 +7,7 @@
     {
       "name": "agent-under-pressure",
       "source": "./",
-      "description": "Revise work the user rejected: reproduce the complaint, fix its cause, keep what already worked."
+      "description": "Revise work the user rejected: carry every earlier complaint into the next version, keep what they liked, and respect any attempt limit they set."
     }
   ]
 }

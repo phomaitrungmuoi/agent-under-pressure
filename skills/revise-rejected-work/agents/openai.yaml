@@ -1,4 +1,4 @@
 interface:
   display_name: "Agent Under Pressure"
-  short_description: "Find the cause when work gets rejected, then fix it"
+  short_description: "Carry every earlier complaint into the next version"
   default_prompt: "Use $revise-rejected-work to revise the version I just rejected."
